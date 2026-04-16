@@ -1,0 +1,23 @@
+.env
+.env.local
+
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Runtime outputs
+outputs/
+logs/
+*.log
+
+# OS/editor artifacts
+.DS_Store
+.idea/
+.vscode/
